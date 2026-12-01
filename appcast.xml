@@ -3,20 +3,23 @@
   <channel>
     <title>Quadrant</title>
     <item>
-      <title>Quadrant 1.2.0</title>
-      <pubDate>Mon, 26 Oct 2026 15:43:56 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>Quadrant 1.2.1</title>
+      <pubDate>Tue, 01 Dec 2026 17:48:40 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <ul>
-<li>Added Snap Layouts (⌃⌥⌘S): pick from 16 ready-made splits like halves, thirds, 20 / 60 / 20, half + stack and quarters, then click a zone to move the window there</li>
+<li>Fixed Maximize Height making the window narrower each time you pressed it when window gaps are on</li>
 </ul>
 <ul>
-<li>Added a Snap layouts section with an animation to the guide</li>
+<li>Fixed a crash when importing a settings file with an invalid modifier-key value</li>
+</ul>
+<ul>
+<li>Fixed undo history growing without limit after many drag-to-snaps</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/kouathao/quadrant-app/releases/download/v1.2.0/Quadrant-1.2.0.zip" type="application/octet-stream" sparkle:edSignature="2EPfRnhfjAKkD6Ku/YcOfs/dcdvwwH+TuooCSWIdGNWvv5NBb+VlqbnsKF/p2Iw5F14D6Vg0UgooZZC/XnxiDQ==" length="2697992" />
+      <enclosure url="https://github.com/kouathao/quadrant-app/releases/download/v1.2.1/Quadrant-1.2.1.zip" type="application/octet-stream" sparkle:edSignature="pc7fekQOygvQnGr+zFZ+l/yi8OzO0seLYp9AVw2Q+assQlRcQ0bntXaCPgDxNZsNHtjwpIlOC0daXRhVvX/dBg==" length="2697914" />
     </item>
   </channel>
 </rss>
